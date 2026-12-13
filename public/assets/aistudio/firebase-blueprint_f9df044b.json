@@ -1,0 +1,50 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A dress or clothing item uploaded by the shop owner",
+      "type": "object",
+      "properties": {
+        "imageUrl": {
+          "type": "string",
+          "description": "Image data or URL of the dress"
+        },
+        "dressType": {
+          "type": "string",
+          "description": "Category or type of the dress",
+          "enum": [
+            "Shirt",
+            "T-Shirt",
+            "Jeans",
+            "Trousers",
+            "Kurta",
+            "Kurti",
+            "Saree",
+            "Suit",
+            "Jacket",
+            "Hoodie",
+            "Dress",
+            "Other"
+          ]
+        },
+        "price": {
+          "type": "number",
+          "description": "Price in INR"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "ISO timestamp of when the product was added"
+        }
+      },
+      "required": ["imageUrl", "dressType", "price", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": {
+        "$ref": "#/entities/Product"
+      },
+      "description": "Collection of dresses uploaded for mp classic wardrop"
+    }
+  }
+}

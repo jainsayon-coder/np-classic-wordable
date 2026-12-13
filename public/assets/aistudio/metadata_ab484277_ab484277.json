@@ -1,0 +1,8 @@
+{
+  "name": "Simple Dress Uploader",
+  "description": "A minimalist tool for shop owners to quickly upload and display new clothing items in their online store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

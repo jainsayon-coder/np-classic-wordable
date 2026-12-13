@@ -1,0 +1,6 @@
+{
+  "name": "mp classic wardrop",
+  "description": "Curated boutique storefront and admin product studio for mp classic wardrop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
